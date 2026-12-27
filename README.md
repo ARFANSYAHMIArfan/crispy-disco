@@ -4,7 +4,7 @@ Laman statik (HTML tunggal) dengan Firebase Firestore dan Firebase Auth (projek 
 
 - `public/index.html`: laman utama.
 - `firestore.rules`: peraturan Firestore. Tampal dalam Firebase Console > Firestore > Rules, atau deploy dengan Firebase CLI.
-- `render.yaml`: konfigurasi Render (Static Site, terbit dari folder `public`).
+- `vercel.yaml`: konfigurasi Vercel (Static Site, terbit dari folder `public`).
 
-Selepas deploy di Render, tambah domain Render (cth. `portal-teknik-vokasional.onrender.com`) dalam
+Selepas deploy di Vercel, tambah domain Vercel (cth. `portal-teknik-vokasional.onvercel.com`) dalam
 Firebase Console > Authentication > Settings > Authorized domains, supaya log masuk Google berfungsi.
